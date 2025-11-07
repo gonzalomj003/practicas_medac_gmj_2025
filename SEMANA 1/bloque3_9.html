@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>bloque3.9</title>
+<style>
+  body {
+    margin: 0;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  main {
+    flex: 1; /* para que el footer quede abajo */
+    padding: 20px;
+  }
+
+  footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+  }
+
+  footer a {
+    color: #4caf50;
+    text-decoration: none;
+    margin: 0 8px;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+  }
+
+  /* Responsive: los enlaces se apilan si la pantalla es muy pequeña */
+  @media (max-width: 400px) {
+    footer a {
+      display: block;
+      margin: 5px 0;
+    }
+  }
+</style>
+</head>
+<body>
+
+<main>
+  <h1>Contenido principal</h1>
+  <p>Aquí va el contenido de tu página...</p>
+</main>
+
+<footer>
+  <p>© 2025 MiSitio. Todos los derechos reservados.</p>
+  <p>
+    <a href="#">FQ</a>
+    <a href="#">Normativa vigente</a>
+    <a href="#">Contacto</a>
+    <a href="#">Política de Privacidad</a>
+  </p>
+</footer>
+
+</body>
+</html>

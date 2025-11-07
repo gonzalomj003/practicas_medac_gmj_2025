@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Menú Responsive con Submenú</title>
+<style>
+  body { margin: 0; font-family: sans-serif; }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #343232;
+    color: white;
+    padding: 10px 20px;
+    flex-wrap: wrap;
+  }
+
+  .logo {
+    font-size: 1.2em;
+    font-weight: bold;
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    padding: 5px;
+    display: block;
+  }
+
+  /* Configuración del submenú */
+  nav li {
+    position: relative;
+  }
+
+  .submenu {
+    display: none;
+    position: absolute;
+    top: 100%; /* justo debajo del elemento padre */
+    left: 0;
+    background: #444;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    min-width: 140px;
+    z-index: 10;
+  }
+
+  .submenu li a {
+    padding: 8px 12px;
+  }
+
+  /* Mostrar el submenú al pasar el ratón */
+  li:hover > .submenu {
+    display: block;
+  }
+
+  /* Responsive: apilar */
+  @media (max-width: 600px) {
+    header {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    nav ul {
+      flex-direction: column;
+      width: 100%;
+    }
+
+    .submenu {
+      position: static;
+      background: #555;
+    }
+
+    .submenu li a {
+      padding-left: 20px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><img src="./images/pago-de-apple.png" alt="LOGO" width="80pxz"></div>
+  <nav>
+    <ul>
+      <li><a href="#">Inicio</a></li>
+      <li>
+        <a href="#">Servicios ▾</a>
+        <ul class="submenu">
+          <li><a href="#">Diseño Web</a></li>
+          <li><a href="#">Marketing</a></li>
+          <li><a href="#">Consultoría</a></li>
+        </ul>
+      </li>
+      <li><a href="#">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+</body>
+</html>

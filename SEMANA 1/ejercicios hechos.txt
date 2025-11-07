@@ -1,0 +1,88 @@
+Listado de ejercicios HTML y CSS
+Bloque 1 - HTML basico (7 ejercicios)
+1. Tu primera pagina
+Crea un documento con la estructura minima (html, head, body). Añade un titulo y un
+parrafo corto con una descripcion de ti o algo que te guste.
+2. Enlaces y navegacion
+Haz una lista con varios enlaces a tus paginas favoritas. Que se abran en una pestaña
+nueva.
+3. Receta de cocina
+Crea una receta usando listas (ul y ol), titulos y una imagen del plato. Que quede mas o
+menos ordenado.
+4. Tabla de alumnos
+Crea una tabla con nombres, edad y ciudad. Añade cabecera con thead y algo de
+contenido inventado.
+5. Formulario simple
+Formulario con nombre, email, mensaje y boton de enviar. No hace falta que funcione,
+solo estructura.
+6. Pagina con secciones
+Crea una pagina con distintas partes: Inicio, Sobre mi, Galeria y Contacto. Usa enlaces
+internos (anclas) para moverte por la misma pagina.
+7. Pagina de articulos
+Haz tres articulos dentro de una seccion. Cada uno con un titulo, autor y texto de
+ejemplo. Usa tambien section y aside.
+Bloque 2 - CSS basico (13 ejercicios)
+8. Conecta tu CSS
+Crea un archivo style.css y enlazalo. Cambia el color del texto, el tipo de letra y el
+tamaño.
+9. Estilos de texto
+Aplica varios estilos: negrita, cursiva, subrayado, centrado, justificado, color de texto y
+espaciado entre lineas.
+10. Colores y fondos
+Pon fondos de colores a las secciones y prueba tambien con una imagen o un
+degradado.
+11. Selectores y clases
+Crea tres parrafos con clases distintas y aplica un estilo distinto a cada uno.
+12. Tarjeta de presentacion
+Crea una caja con borde redondeado, sombra y un texto centrado. Puedes poner tu
+nombre y una foto.
+13. Botones con estilo
+Crea varios botones con clases (por ejemplo .btn-primary, .btn-secondary, .btn-danger)
+y que cambien de color al pasar el raton.
+14. Menu horizontal
+Crea un nav con una lista ul sin viñetas y que los elementos se vean en linea. Añade
+efectos hover.
+15. Caja informativa
+Haz una caja con un icono (puede ser un emoji), un titulo y un texto corto. Usa margin,
+padding y border.
+16. Tipografia personalizada
+Usa una fuente de Google Fonts y aplica distintos tamaños para h1, h2 y p.
+17. Caja centrada
+Haz que un div quede centrado vertical y horizontalmente en la pantalla. (pista: usa
+flexbox o position absolute).
+18. Sombras y bordes
+Crea cuatro cajas y cambia los bordes y sombras para practicar combinaciones.
+19. Botones animados
+Crea un boton que cambie de color o tamaño suavemente al pasar el raton (transition y
+transform).
+20. Hover con imagen
+Crea una imagen que al pasar el raton se oscurezca o aparezca un texto encima (usa
+position absolute).
+Bloque 3 - Layouts y responsive (10 ejercicios)
+21. Layout con Flexbox
+Crea un contenedor con tres cajas alineadas horizontalmente y separadas entre si.
+22. Alineaciones Flex
+Prueba justify-content y align-items para centrar las cajas de distintas maneras.
+23. Menu responsive
+Crea un header con logo a la izquierda y menu a la derecha. En pantallas pequeñas que
+se apilen.
+24. Tarjetas de productos
+Crea tres tarjetas de productos con imagen, titulo y precio. Usa flexbox y añade hover.
+25. Galeria con Grid
+Haz una cuadrícula con 6 imagenes en 3 columnas por 2 filas usando display grid.
+26. Diseño adaptable
+Haz que la galeria anterior pase a 2 columnas en tablet y 1 en movil con media queries.
+27. Seccion de servicios
+Crea una seccion con tres bloques con icono y texto, usa flexbox o grid.
+28. Cabecera fija
+Haz una cabecera con fondo y menu que quede fija arriba al hacer scroll (position
+sticky, top 0).
+29. Pie de pagina
+Crea un footer con enlaces y texto centrado. Que se vea bien en pantallas pequeñas
+tambien.
+30. Mini landing page
+Combina todo lo aprendido:
+- Cabecera con logo y menu
+- Hero con titulo grande y boton
+- Seccion con tres servicios
+- Pie de pagina simple

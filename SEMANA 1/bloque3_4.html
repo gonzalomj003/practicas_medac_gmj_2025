@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bloque3.4</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 40px;
+  }
+
+  .contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Para que se adapten en pantallas pequeñas */
+  }
+
+  .tarjeta {
+    background-color: #fff;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: all 0.3s ease;
+    text-align: center;
+  }
+
+  .tarjeta:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+  }
+
+  .tarjeta img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+
+  .tarjeta h3 {
+    margin: 15px 0 5px;
+    color: #333;
+  }
+
+  .tarjeta p {
+    color: #888;
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+</style>
+</head>
+<body>
+
+  <div class="contenedor">
+    <div class="tarjeta">
+      <img src="./images/fashion-1283863_1280.jpg" alt="Producto 1">
+      <h3>Jersey texturizado</h3>
+      <p>$19.99</p>
+    </div>
+
+    <div class="tarjeta">
+      <img src="./images/tennis-7968714_1280.png" alt="Producto 2">
+      <h3>Tennis shoes</h3>
+      <p>$24.99</p>
+    </div>
+
+    <div class="tarjeta">
+      <img src="./images/fashion-1283863_1280.jpg" alt="Producto 1">
+      <h3>Jersey texturizado</h3>
+      <p>$19.99</p>
+    </div>
+  </div>
+
+</body>
+</html>

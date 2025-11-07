@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>bloque3.7</title>
+<style>
+  body {
+    margin: 0;
+    font-family: sans-serif;
+    background: #f0f0f0;
+    padding: 20px;
+  }
+
+  h1 {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .servicios {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap; /* para que se apilen en móviles */
+  }
+
+  .bloque {
+    background: white;
+    flex: 1 1 250px; /* flexible, mínimo 250px */
+    max-width: 300px;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  .bloque img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 15px;
+  }
+
+  .bloque h3 {
+    margin: 10px 0;
+    font-size: 18px;
+  }
+
+  .bloque p {
+    font-size: 14px;
+    color: #555;
+  }
+</style>
+</head>
+<body>
+
+<h1>Servicios</h1>
+
+<div class="servicios">
+  <div class="bloque">
+    <img src="./images/sitio-web.png" alt="Icono 1">
+    <h3>Diseño Web</h3>
+    <p>Creación de sitios web modernos, responsivos y atractivos.</p>
+  </div>
+  <div class="bloque">
+    <img src="./images/publicidad.png" alt="Icono 2">
+    <h3>Marketing</h3>
+    <p>Estrategias digitales para aumentar tu presencia en línea.</p>
+  </div>
+  <div class="bloque">
+    <img src="./images/consultoria-estrategica.png" alt="Icono 3">
+    <h3>Consultoría</h3>
+    <p>Asesoramiento profesional para optimizar tus procesos.</p>
+  </div>
+</div>
+
+</body>
+</html>

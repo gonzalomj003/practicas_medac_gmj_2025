@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página con Secciones</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            scroll-behavior: smooth; /* Desplazamiento suave al hacer clic en los enlaces */
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+            position: fixed;
+            top: 0;
+            width: 100%;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 80px 20px; /* deja espacio para el header fijo */
+            min-height: 100vh;
+        }
+
+        #inicio { background-color: #f0f8ff; }
+        #sobremi { background-color: #e6ffe6; }
+        #galeria { background-color: #fff0f5; }
+        #contacto { background-color: #ffffe0; }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .galeria img {
+            width: 200px;
+            margin: 10px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.2);
+        }
+
+        .galeria {
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #333;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#sobremi">Sobre mí</a>
+            <a href="#galeria">Galería</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section id="inicio">
+        <h2>Inicio</h2>
+        <p>Bienvenido a mi página personal. Aquí podrás conocer más sobre mí, ver algunas fotos y contactarme fácilmente.</p>
+    </section>
+
+    <section id="sobremi">
+        <h2>Sobre mí</h2>
+        <p>Hola, soy <strong>Alex García</strong>, un apasionado del diseño web y la fotografía. Me encanta crear sitios atractivos y funcionales, y capturar momentos únicos con mi cámara.</p>
+    </section>
+
+    <section id="galeria">
+        <h2>Galería</h2>
+        <div class="galeria">
+            <img src="https://via.placeholder.com/200" alt="Foto 1">
+            <img src="https://via.placeholder.com/200" alt="Foto 2">
+            <img src="https://via.placeholder.com/200" alt="Foto 3">
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Puedes escribirme a <a href="mailto:alex@example.com">alex@example.com</a> o dejarme un mensaje en mis redes sociales.</p>
+    </section>
+
+    <footer>
+        &copy; 2025 Mi Página Personal
+    </footer>
+
+</body>
+</html>
+
+</body>
+</html>

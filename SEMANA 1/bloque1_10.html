@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- index.html -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ejemplo: fondos y degradados</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Ejemplo de Fondos y Estilos</h1>
+  </header>
+
+  <section class="centrado">
+    <p>Texto centrado con fondo degradado.</p>
+  </section>
+
+  <section class="negrita">
+    <p>Texto en negrita con un fondo de color sólido.</p>
+  </section>
+
+  <section class="cursiva">
+    <p>Texto en cursiva con una imagen de fondo.</p>
+  </section>
+
+  <section class="subrayado">
+    <p>Texto subrayado con fondo pastel.</p>
+  </section>
+
+  <section class="justificado">
+    <p>Este párrafo está justificado. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec auctor, metus a porttitor facilisis, nulla erat suscipit risus, a viverra augue elit vel justo.</p>
+  </section>
+</body>
+</html>
+
+
+/* ----------------------------- */
+/* Archivo: style.css            */
+/* ----------------------------- */
+
+body {
+  font-family: 'Arial', sans-serif;
+  color: #2c3e50;
+  font-size: 18px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+header {
+  background: linear-gradient(90deg, #1a73e8, #42a5f5);
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+  text-decoration: underline;
+}
+
+section {
+  padding: 40px;
+  margin: 20px;
+  border-radius: 12px;
+  color: #fff;
+}
+
+.centrado {
+  text-align: center;
+  background: linear-gradient(135deg, #16a085, #1abc9c);
+}
+
+.negrita {
+  font-weight: bold;
+  background-color: #c0392b;
+}
+
+.cursiva {
+  font-style: italic;
+  background-image: url('https://picsum.photos/800/400');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+
+.subrayado {
+  text-decoration: underline;
+  background-color: #f1c40f;
+  color: #2c3e50;
+}
+
+.justificado {
+  text-align: justify;
+  background: linear-gradient(180deg, #8e44ad, #9b59b6);
+}
+
+</body>
+</html>

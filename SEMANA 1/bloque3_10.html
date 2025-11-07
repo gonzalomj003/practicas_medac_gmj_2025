@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Mini Landing Page</title>
+<style>
+  /* Reset básico */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  /* --- CABECERA --- */
+  header {
+    position: sticky;
+    top: 0;
+    background-color: #333;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    z-index: 1000;
+    flex-wrap: wrap;
+  }
+
+  .logo { font-size: 1.5em; font-weight: bold; }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  nav a:hover { text-decoration: underline; }
+
+  /* --- HERO --- */
+  .hero {
+    background: #4caf50;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+  }
+
+  .hero h1 { font-size: 3em; margin-bottom: 20px; }
+
+  .hero button {
+    background: white;
+    color: #4caf50;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1em;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+
+  .hero button:hover {
+    background: #e0e0e0;
+  }
+
+  /* --- SECCION SERVICIOS --- */
+  .servicios {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 50px 20px;
+    background: #f0f0f0;
+  }
+
+  .bloque {
+    background: white;
+    flex: 1 1 250px;
+    max-width: 300px;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  .bloque img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 15px;
+  }
+
+  .bloque h3 { margin: 10px 0; font-size: 18px; }
+  .bloque p { font-size: 14px; color: #555; }
+
+  /* --- FOOTER --- */
+  footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: auto;
+  }
+
+  footer a {
+    color: #4caf50;
+    text-decoration: none;
+    margin: 0 8px;
+  }
+
+  footer a:hover { text-decoration: underline; }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    .servicios { flex-direction: column; align-items: center; }
+    nav ul { flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 10px; }
+    .hero h1 { font-size: 2.2em; }
+  }
+</style>
+</head>
+<body>
+
+<!-- CABECERA -->
+<header>
+  <div class="logo"><img src="./images/consultoria-estrategica.png" alt="GMB" width="80px"></div>
+  <nav>
+    <ul>
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#">Servicios</a></li>
+      <li><a href="#">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Bienvenido a GM BONILLA Consulting</h1>
+  <button>Comenzar</button>
+</section>
+
+<!-- SERVICIOS -->
+<section class="servicios">
+  <div class="bloque">
+    <img src="./images/sitio-web.png" alt="Diseño Web">
+    <h3>Diseño Web</h3>
+    <p>Creación de sitios web modernos, responsivos y atractivos.</p>
+  </div>
+  <div class="bloque">
+    <img src="./images/publicidad.png" alt="Marketing">
+    <h3>Marketing</h3>
+    <p>Estrategias digitales para aumentar tu presencia en línea.</p>
+  </div>
+  <div class="bloque">
+    <img src="./images/consultoria-estrategica.png" alt="Consultoría">
+    <h3>Consultoría</h3>
+    <p>Asesoramiento profesional para optimizar tus procesos.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 GM BONILLA. Todos los derechos reservados.</p>
+  <p>
+    <a href="#">FQ</a>
+    <a href="#">Normativa</a>
+    <a href="#">Contacto</a>
+    <a href="#">Política de Privacidad</a>
+  </p>
+</footer>
+
+</body>
+</html>
